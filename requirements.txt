@@ -1,5 +1,8 @@
 
+
 streamlit
 numpy
 sympy
 matplotlib
+pandas
+
